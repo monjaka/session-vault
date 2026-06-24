@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Session Vault Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.55;
+      }
+
+      body {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 40px 20px;
+        color: #161616;
+        background: #f7f7f4;
+      }
+
+      h1,
+      h2 {
+        line-height: 1.2;
+      }
+
+      h1 {
+        margin-top: 0;
+      }
+
+      h2 {
+        margin-top: 32px;
+      }
+
+      li + li {
+        margin-top: 6px;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        body {
+          color: #f3f2eb;
+          background: #20211e;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Session Vault Privacy Policy</h1>
+      <p><strong>Effective date:</strong> June 24, 2026</p>
+
+      <p>Session Vault is a Chrome extension that locks selected website sessions, or all website cookies if enabled, behind a local encrypted vault.</p>
+
+      <h2>Data Session Vault Processes</h2>
+      <p>Session Vault processes the following data locally in the user's browser profile:</p>
+      <ul>
+        <li>Cookie names, values, domains, paths, expiration dates, security attributes, same-site attributes, store IDs, and partition keys for protected sites or all websites when all-cookie mode is enabled.</li>
+        <li>Protected site/group configuration.</li>
+        <li>Protected tab URLs needed to shield tabs while locked and restore them after unlock.</li>
+        <li>Extension settings such as idle timeout, lock-on-computer-lock, and all-cookie mode.</li>
+        <li>Encrypted vault records, transaction journal metadata, and diagnostics that do not include cookie values, passwords, or encryption keys.</li>
+      </ul>
+      <p>Session Vault does not intentionally collect page contents, form contents, personal communications, financial information, health information, precise location, or browsing history beyond the cookie domains and tab URLs needed to provide its locking feature.</p>
+
+      <h2>How Data Is Used</h2>
+      <p>Session Vault uses this data only to:</p>
+      <ul>
+        <li>Encrypt protected cookie snapshots.</li>
+        <li>Delete live protected cookies while locked.</li>
+        <li>Restore protected cookies after password unlock.</li>
+        <li>Block protected web requests while locked.</li>
+        <li>Shield protected tabs while locked.</li>
+        <li>Recover safely after browser restart, extension restart, or interrupted lock/unlock transactions.</li>
+      </ul>
+
+      <h2>Local Storage and Encryption</h2>
+      <p>Cookie values are encrypted locally with AES-GCM before being stored in extension persistent storage.</p>
+      <p>The master password is never stored. The vault master key is wrapped with a password-derived key and stored only as authenticated ciphertext. When unlocked, the unwrapped vault key is kept in Chrome's in-memory extension storage and is cleared when the browser restarts, the extension reloads, or the vault locks.</p>
+
+      <h2>Network Transfer</h2>
+      <p>Session Vault makes no external network requests of its own.</p>
+      <p>Session Vault does not transmit cookie values, passwords, encryption keys, protected domain lists, browsing data, vault contents, analytics, telemetry, crash reports, or usage events to the developer or to third parties.</p>
+
+      <h2>Third-Party Sharing and Sale</h2>
+      <p>Session Vault does not sell, rent, share, transfer, or disclose user data to third parties for advertising, analytics, profiling, credit-worthiness, or data brokerage.</p>
+      <p>Session Vault does not use user data for personalized advertising.</p>
+
+      <h2>Chrome Web Store Limited Use Statement</h2>
+      <p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+      <p>Session Vault limits use of user data to providing and improving its single purpose: locking and restoring local browser cookie sessions.</p>
+
+      <h2>Data Retention and Deletion</h2>
+      <p>Encrypted vault data and settings remain in the user's local browser profile until the user removes protected groups, clears extension storage, or uninstalls the extension.</p>
+      <p>Uninstalling Session Vault removes extension storage managed by Chrome. Cookies restored into Chrome are controlled by Chrome and the websites that set them.</p>
+
+      <h2>Security Limits</h2>
+      <p>Session Vault is intended to reduce risk from an unattended, still-signed-in browser. It does not protect against malware, administrator/root access, malicious extensions, memory inspection while unlocked, disabling or uninstalling the extension, or sensitive content that is already visible on screen before lock.</p>
+      <p>Session Vault does not encrypt localStorage, IndexedDB, CacheStorage, service workers, or browser cache in the first release.</p>
+
+      <h2>Contact</h2>
+      <p>Publisher/contact: <strong>Michael Ashworth michael.ashworth@hotmail.com.</strong></p>
+    </main>
+  </body>
+</html>
